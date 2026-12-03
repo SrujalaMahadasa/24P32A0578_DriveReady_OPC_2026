@@ -1,0 +1,9 @@
+
+test_number,input,expected_keywords
+1,Is chocolate cake available?,chocolate cake;available
+2,Do you sell donuts?,donut;not available
+3,How much are 10 cupcakes?,800
+4,Are you open on Sunday?,10 AM;6 PM
+5,How much are 2 chocolate cakes?,1300
+6,Can I order 0 cupcakes?,invalid
+7,I want to book 2 cupcakes but I have not given my name, name
