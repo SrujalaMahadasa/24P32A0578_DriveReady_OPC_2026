@@ -1,0 +1,9 @@
+test_number,input,expected_intent
+1,Good morning!,other
+2,Hi,other
+3,What is the price of chocolate cake?,faq
+4,Is plum cake nut-free?,faq
+5,Do you deliver to my area?,faq
+6,I am Ravi book 2 eggless plum cakes for 24 Dec,order
+7,I want to order one chocolate cake for tomorrow,order
+8,Hi naaku chocolate cake price cheppandi,faq
