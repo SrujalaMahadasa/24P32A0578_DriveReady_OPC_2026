@@ -1,0 +1,6 @@
+test_number,input,expected_keywords
+1,Do you deliver?,5 km
+2,Is the plum cake nut-free?,nuts
+3,How much notice for a photo cake?,48 hours
+4,Can I pay by UPI?,UPI
+5,Do you sell biryani?,check with the owner
